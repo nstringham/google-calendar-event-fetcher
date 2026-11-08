@@ -3,6 +3,7 @@ src/
 **/*.test.*
 .editorconfig
 oxlint.config.ts
+pnpm-workspace.yaml
 tsconfig.json
 vitest.config.ts
 google-calendar-event-fetcher-*.tgz
