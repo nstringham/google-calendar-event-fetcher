@@ -47,7 +47,7 @@
     "lint:fix": "oxlint --fix",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
-    "version": "version-changelog CHANGELOG.md && git add CHANGELOG.md",
+    "version": "update-changelog-version CHANGELOG.md && git add CHANGELOG.md",
     "prepack": "pnpm run build"
   },
   "devDependencies": {
@@ -59,7 +59,7 @@
     "oxlint-tsgolint": "^7.0.2001",
     "playwright": "^1.61.1",
     "typescript": "^7.0.2",
-    "version-changelog": "^3.1.1",
+    "update-changelog-version": "^1.0.0",
     "vitest": "^5.0.0"
   },
   "peerDependencies": {
