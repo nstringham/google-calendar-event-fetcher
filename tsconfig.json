@@ -5,7 +5,6 @@
     "skipLibCheck": true,
 
     "declaration": true,
-    "declarationMap": true,
     "rootDir": "src",
     "outDir": "lib",
 
