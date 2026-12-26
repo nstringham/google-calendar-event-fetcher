@@ -48,4 +48,4 @@ jobs:
           cache: pnpm
           registry-url: https://registry.npmjs.org
       - run: pnpm ci
-      - run: pnpm publish
+      - run: pnpm publish --no-git-checks
