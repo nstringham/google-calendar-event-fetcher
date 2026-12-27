@@ -232,8 +232,8 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
       update-changelog-version:
-        specifier: ^1.0.0
-        version: 1.0.0
+        specifier: ^1.1.0
+        version: 1.1.0
       vitest:
         specifier: ^5.0.0
         version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.0.12)
@@ -1111,8 +1111,8 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
-  update-changelog-version@1.0.0:
-    resolution: {integrity: sha512-zvx2uQ7+bjz0yySyUHUQrzz2e6mBz1h63KxJg1mNHPfyAi1swi1yWOacSy59eOPqEMuCRxGSwpyjuKfdaJMjng==}
+  update-changelog-version@1.1.0:
+    resolution: {integrity: sha512-4QB4bQ4VphlROrrOYfU7p91svMRM5PQYyQ6Bn6UMojUsnsvDOtEqrFWM07L8FsThfeDr7mterzoI83PjDukycg==}
     engines: {node: ^22.18.0 || >=24.2.0}
     hasBin: true
 
@@ -1865,7 +1865,7 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
 
-  update-changelog-version@1.0.0: {}
+  update-changelog-version@1.1.0: {}
 
   vite@8.0.12:
     dependencies:
