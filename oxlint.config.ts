@@ -11,5 +11,6 @@ export default defineConfig({
   rules: {
     curly: "warn",
     eqeqeq: ["warn", "smart"],
+    "typescript/switch-exhaustiveness-check": "warn",
   },
 });
